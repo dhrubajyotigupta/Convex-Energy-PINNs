@@ -1,0 +1,9 @@
+time_s,common_mesh,comparison,restricted_gradient_relative_L2_pct,explanation
+0.5,M1,FEM5 minus FEM7,0.58905936228,gradient of nodal restriction; native fine-cell gradients excluded
+2.5,M1,FEM5 minus FEM7,0.55122167357,gradient of nodal restriction; native fine-cell gradients excluded
+3,M1,FEM5 minus FEM7,0.54931806733,gradient of nodal restriction; native fine-cell gradients excluded
+4.5,M1,FEM5 minus FEM7,0.062709018381,gradient of nodal restriction; native fine-cell gradients excluded
+0.5,M2,FEM5 minus FEM7,0.58921438311,gradient of nodal restriction; native fine-cell gradients excluded
+2.5,M2,FEM5 minus FEM7,0.55106800565,gradient of nodal restriction; native fine-cell gradients excluded
+3,M2,FEM5 minus FEM7,0.54915572489,gradient of nodal restriction; native fine-cell gradients excluded
+4.5,M2,FEM5 minus FEM7,0.060003687618,gradient of nodal restriction; native fine-cell gradients excluded

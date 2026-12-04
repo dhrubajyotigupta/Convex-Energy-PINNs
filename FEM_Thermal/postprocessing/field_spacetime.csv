@@ -1,0 +1,6 @@
+study,common_mesh,kind,time_levels,rel_L2_coarse_minus_mid_pct,rel_L2_mid_minus_fine_pct,correction_cosine,correction_norm_ratio,indicative_order_p,order_validity
+Spatial M1/M2/M3 at T2,M1,"entire volume, 0-12s",381,0.56586874823,0.147139368,0.99799668777,3.8458011335,1.9432841628,aligned decreasing corrections; indicative only
+Spatial M2/M3 at T2,M2,"entire volume, 0-12s",381,,0.14848636824,,,,two levels only; no convergence order
+Spatial M2/M3 at T2,M2,"top 0.5mm strip, y=2-6mm, 0-3s",241,,0.21206773253,,,,"two levels only; local region, not global field"
+Temporal M1 T1/T2/T3,M1,"entire volume, 0-12s",191,1.2899874336,0.66810001044,0.9986135261,1.930829836,0.9492210252,aligned decreasing corrections; indicative only
+Temporal M2 T1/T2/T3,M2,"entire volume, 0-12s",191,1.3015901399,0.67456666317,0.99860663502,1.9295204033,0.9482422994,aligned decreasing corrections; indicative only

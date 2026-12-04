@@ -1,0 +1,33 @@
+name: convex-energy-fem
+
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  # Python
+  - python=3.12.12
+
+  # Finite element formulation and assembly
+  - fenics-dolfinx=0.10.0
+  - fenics-basix=0.10.0
+  - fenics-ffcx=0.10.1
+  - fenics-ufl=2025.2.1
+
+  # Linear algebra and parallel computation
+  - petsc=3.24.4=real_*
+  - petsc4py=3.24.4
+  - hypre=3.1.0
+  - mpich=4.3.2
+  - mpi4py=4.1.1
+
+  # Numerical computation and postprocessing
+  - numpy=2.4.2
+  - pandas=3.0.1
+
+  # Thermal history storage
+  - hdf5=1.14.6=mpi_mpich_*
+  - h5py=3.15.1=nompi_*
+
+  # Visualization
+  - matplotlib-base=3.10.8
