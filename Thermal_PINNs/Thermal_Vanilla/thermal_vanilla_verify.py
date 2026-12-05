@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 import torch
 
-from train import (HERE, Candidate, DEFAULT_SEED, LC_MM, TC_S, TRAIN_DTYPE,
+from thermal_vanilla_train import (HERE, OUTPUT_ROOT, Candidate, DEFAULT_SEED, LC_MM, TC_S, TRAIN_DTYPE,
                    MONITOR_SEED, MONITOR_COUNTS, GROUPS, make_model,
                    make_physics, make_datagen, create_cloud, monitor_components,
                    reseed, save_table)
@@ -132,7 +132,7 @@ def main():
     reseed(DEFAULT_SEED)
     model, state = load_model(args.checkpoint, device)
     physics = make_physics(device)
-    output = HERE / '_local_runs' / 'verification'
+    output = OUTPUT_ROOT / 'verification'
     output.mkdir(parents=True, exist_ok=True)
 
     print(f"Seed {state['seed']}, selected iteration {state['best_epoch']}")

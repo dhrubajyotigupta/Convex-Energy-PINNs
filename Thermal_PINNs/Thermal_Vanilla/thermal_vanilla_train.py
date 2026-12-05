@@ -25,11 +25,14 @@ import torch
 
 HERE = Path(__file__).resolve().parent
 PARENT = HERE.parent
+ROOT = HERE.parents[1]
+OUTPUT_ROOT = ROOT / '_local_runs' / 'thermal_vanilla'
+sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(PARENT))
 from material import ThermalMaterial
-from datagen import Datagen
-from model import VanillaPINN
-from physics import Physics
+from thermal_vanilla_datagen import Datagen
+from thermal_vanilla_model import VanillaPINN
+from thermal_vanilla_physics import Physics
 
 ## Training parameters
 PROTOCOL = 'Thermal_Vanilla'
@@ -80,7 +83,7 @@ def sha256(path):
 
 
 def source_hashes():
-    paths = [HERE / x for x in ('train.py', 'model.py', 'physics.py', 'datagen.py')]
+    paths = [HERE / x for x in ('thermal_vanilla_train.py', 'thermal_vanilla_model.py', 'thermal_vanilla_physics.py', 'thermal_vanilla_datagen.py')]
     paths += [PARENT / 'material.py', PARENT / 'material.csv']
     return {str(p.relative_to(PARENT)): sha256(p) for p in paths}
 
@@ -105,7 +108,7 @@ def save_table(path, rows):
         return
     tmp = path.with_name(path.name + '.tmp')
     with tmp.open('w', newline='') as f:
-        writer = csv.DictWriter(f, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     os.replace(tmp, path)
@@ -422,7 +425,7 @@ def main():
 
     device = torch.device(args.device)
     candidate = Candidate()
-    run_dir = HERE / '_local_runs' / f'seed_{args.seed}'
+    run_dir = OUTPUT_ROOT / f'seed_{args.seed}'
     physics = make_physics(device)
     train(run_dir, candidate, args.seed, device, physics, source_hashes())
 

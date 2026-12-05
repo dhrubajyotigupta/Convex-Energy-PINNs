@@ -13,8 +13,8 @@ from matplotlib.cm import ScalarMappable
 import numpy as np
 import torch
 
-from train import HERE, DEFAULT_SEED, make_physics, reseed
-from verify import (CHECKPOINT, load_model, predict_temperature,
+from thermal_vanilla_train import HERE, OUTPUT_ROOT, DEFAULT_SEED, make_physics, reseed
+from thermal_vanilla_verify import (CHECKPOINT, load_model, predict_temperature,
                     temperature_snapshots)
 
 DPI = 600
@@ -120,7 +120,7 @@ def main():
     reseed(DEFAULT_SEED)
     model, _ = load_model(args.checkpoint, device)
     physics = make_physics(device)
-    output = HERE / '_local_runs' / 'plots'
+    output = OUTPUT_ROOT / 'plots'
     output.mkdir(parents=True, exist_ok=True)
     plot_thermal_cycles(model, physics, output)
     plot_longitudinal_section(model, physics, output)

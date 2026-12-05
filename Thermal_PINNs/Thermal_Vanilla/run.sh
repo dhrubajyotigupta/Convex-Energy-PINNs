@@ -10,10 +10,10 @@ if [[ "${1:-}" == "--all" ]]; then
 
     for seed in 101 202 303 404 505 606 707; do
         echo "Training seed ${seed}"
-        python -u train.py --seed "$seed" "$@"
+        python -u thermal_vanilla_train.py --seed "$seed" "$@"
     done
 
 ## Run a single seed
 else
-    python -u train.py "$@"
+    python -u thermal_vanilla_train.py "$@"
 fi
