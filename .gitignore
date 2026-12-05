@@ -35,3 +35,6 @@ desktop.ini
 
 # Zenodo preparation files
 /_zenodo_upload/
+
+# Local simulation, training and verification outputs
+**/_local_runs/
