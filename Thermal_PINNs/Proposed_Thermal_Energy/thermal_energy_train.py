@@ -29,7 +29,7 @@ ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent))
 
-from material import ThermalMaterial
+from thermal_material import ThermalMaterial
 from thermal_energy_model import ThermalEnergyPINN
 from thermal_energy_datagen import Datagen
 from thermal_energy_physics import Physics
@@ -114,7 +114,7 @@ def sha256(path):
 
 def all_source_hashes():
     paths = (HERE/'thermal_energy_model.py', HERE/'thermal_energy_datagen.py',
-             HERE/'thermal_energy_physics.py', HERE.parent/'material.py',
+             HERE/'thermal_energy_physics.py', HERE.parent/'thermal_material.py',
              HERE.parent/'material.csv', HERE/'thermal_energy_train.py')
     for p in paths:
         if not p.exists():

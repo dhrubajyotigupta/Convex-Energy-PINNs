@@ -1,0 +1,18 @@
+{
+  "seed": 4,
+  "status": "stationary",
+  "initial_residual_N": 797.4276669910057,
+  "final_residual_N": 6.144629602537296e-05,
+  "tolerance_N": 7.974276669910057e-05,
+  "train_gain_mJ": 2.555752344376466,
+  "train_base_potential_mJ": 25.781875948613614,
+  "train_final_potential_mJ": 23.22612360423715,
+  "train_yield_max_MPa": 1.7881393432617188e-13,
+  "train_replay_s": 42.54894288443029,
+  "solve_s": 498.9069766588509,
+  "first_predictor_linear_s": 27.942285703495145,
+  "production_MCR_s": 541.4559195432812,
+  "assembly_verification_s": 1.1809560740366578,
+  "preconditioner_s": 4.700438414700329,
+  "remaining_solve_s": 465.0832964666188
+}

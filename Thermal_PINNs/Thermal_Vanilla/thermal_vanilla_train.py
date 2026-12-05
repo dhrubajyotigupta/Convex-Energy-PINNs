@@ -29,7 +29,7 @@ ROOT = HERE.parents[1]
 OUTPUT_ROOT = ROOT / '_local_runs' / 'thermal_vanilla'
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(PARENT))
-from material import ThermalMaterial
+from thermal_material import ThermalMaterial
 from thermal_vanilla_datagen import Datagen
 from thermal_vanilla_model import VanillaPINN
 from thermal_vanilla_physics import Physics
@@ -84,7 +84,7 @@ def sha256(path):
 
 def source_hashes():
     paths = [HERE / x for x in ('thermal_vanilla_train.py', 'thermal_vanilla_model.py', 'thermal_vanilla_physics.py', 'thermal_vanilla_datagen.py')]
-    paths += [PARENT / 'material.py', PARENT / 'material.csv']
+    paths += [PARENT / 'thermal_material.py', PARENT / 'material.csv']
     return {str(p.relative_to(PARENT)): sha256(p) for p in paths}
 
 

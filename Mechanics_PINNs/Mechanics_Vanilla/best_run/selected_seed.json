@@ -1,0 +1,84 @@
+{
+  "seed": 6,
+  "physics_mean_rank": 2.6666666666666665,
+  "ranking_metrics": {
+    "J2_max_equivalent_bending_stress_MPa": 184.67144442332173,
+    "J2_all_six_traction_vector_rms_MPa": 8.876431248116395,
+    "J2_max_section_force_N": 4942.325734726531
+  },
+  "selection": "physics-only final release diagnostics; all seven included in statistics; sample std ddof=1",
+  "source": "seed_runs/seed_6",
+  "config": {
+    "width": 32,
+    "depth": 5,
+    "seed": 6,
+    "lc": 0.0015,
+    "uc": 1.5e-06,
+    "stress_scale": 200000000.0,
+    "first_steps": 10000,
+    "later_steps": 2000,
+    "lr": 0.001,
+    "train_factor": 8.0,
+    "monitor_every": 100,
+    "grad_clip": 5.0,
+    "weights": {
+      "eq": 1.0,
+      "const": 10.0,
+      "bc_const": 5.0,
+      "top": 1.0,
+      "sides": 1.0
+    },
+    "release_steps": 20,
+    "precision": "float32",
+    "history_precision": "float64",
+    "history_field_evaluation": "float64_from_frozen_float32_network",
+    "thermal_precision": "float32"
+  },
+  "release_summary": {
+    "last_committed": 401,
+    "complete": true,
+    "release_updates_completed": 140000,
+    "release_optimization_s": 7854.185998119414,
+    "original_clamped_optimization_s": 32314.02787864767,
+    "all_release_screens_pass": false,
+    "recorded_release_wall_s": 7910.231481437571,
+    "final_probe_replay_pass": true
+  },
+  "reaction_projection": {
+    "raw_force_N": [
+      868.8514505192819,
+      -1296.576036716375,
+      23116.820593612607
+    ],
+    "raw_moment_Nm": [
+      3.910162938593218,
+      -15.424142995178212,
+      -1.8780045545875288
+    ],
+    "balanced_force_N": [
+      -3.783116629842562e-13,
+      1.2661215158526522e-12,
+      -3.6684618518732226e-11
+    ],
+    "balanced_moment_Nm": [
+      6.947599672906252e-15,
+      -4.2250273990584886e-14,
+      4.992542030760266e-15
+    ],
+    "correction_relative_L2": 0.5599611458272381,
+    "removed_rms_Pa": 72719218.68601122,
+    "condition_number": 300.0000000000003,
+    "independent_force_N": [
+      0.004570925199379632,
+      0.035202775284536754,
+      0.05545253329266203
+    ],
+    "independent_moment_Nm": [
+      -0.00021322538159309126,
+      0.00034061079121616066,
+      -0.0001878917396035091
+    ],
+    "independent_force_fraction": 1.8417221009141103e-06,
+    "independent_moment_fraction": 3.102122318169854e-07
+  }
+}

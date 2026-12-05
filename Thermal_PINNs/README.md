@@ -2,7 +2,7 @@
 
 This directory contains the Vanilla thermal PINN and the proposed Thermal Energy PINN for transient thermal modeling of a single laser scan over an SS316L substrate.
 
-Both models account for temperature-dependent thermal conductivity and specific heat capacity, moving laser heating, convection and radiation. The bottom surface is maintained at ambient temperature. Material properties and sensible enthalpy calculations are shared through `material.csv` and `material.py`.
+Both models account for temperature-dependent thermal conductivity and specific heat capacity, moving laser heating, convection and radiation. The bottom surface is maintained at ambient temperature. Material properties and sensible enthalpy calculations are shared through `material.csv` and `thermal_material.py`.
 
 ## Physical problem
 
