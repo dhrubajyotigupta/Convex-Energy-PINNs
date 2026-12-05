@@ -1,0 +1,37 @@
+name: convex-energy-pinn
+
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  # Python
+  - python=3.12
+  - pip
+
+  # Numerical computation and postprocessing
+  - numpy=2.4.6
+  - scipy=1.18.0
+  - pandas=3.0.3
+  - threadpoolctl=3.6.0
+
+  # MCR refinement
+  - petsc=3.24.4=real_*
+  - petsc4py=3.24.4
+  - mpich=4.3.2
+  - mpi4py=4.1.1
+
+  # Data storage
+  - h5py=3.15.1
+
+  # Visualization
+  - matplotlib-base=3.11.0
+
+  # Jupyter notebook
+  - notebook=7.5.3
+  - ipykernel=6.31.0
+
+  # PyTorch with CUDA 12.8
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.10.0+cu128
