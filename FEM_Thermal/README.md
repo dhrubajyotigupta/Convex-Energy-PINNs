@@ -23,9 +23,9 @@ bash run_fem.sh smoke
 
 The configurations FEM1 to FEM7 and FEM2_Q8 correspond to the convergence study presented in the manuscript. To reproduce the reference solution, run
 
-​```bash
+```bash
 bash run_fem.sh FEM7
-​```
+```
 **Note:** FEM7 uses approximately 7.4 million tetrahedral elements and requires substantial computational time, memory and disk space. Run the smoke test or a coarser configuration (FEM1) before attempting FEM7.
 
 Results are saved in `../_local_runs/thermal_fem/`. Custom simulation parameters can be specified directly through `thermal_fem.py`.
