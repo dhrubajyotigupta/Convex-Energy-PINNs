@@ -1,0 +1,12 @@
+# Source: Ozcan, Kollmannsberger, Jomo, Rank, "Residual stresses in metal deposition modeling: discretizations of higher order," arXiv:1809.07663, Table 2 (PDF page 19).
+# Table 2 credits NeT tensile data cited as Ficquet et al. (2009).
+# True stress in MPa at true plastic strain in percent. Blank entries are absent from the published source; DO NOT treat them as zero.
+temperature_C,stress_MPa_at_0pct,stress_MPa_at_0p2pct,stress_MPa_at_1pct,stress_MPa_at_2pct,stress_MPa_at_5pct,stress_MPa_at_10pct,stress_MPa_at_20pct,stress_MPa_at_30pct,stress_MPa_at_40pct
+23,210,238,292,325,393,494,648,775,880
+275,150,173.7,217,249,325,424,544,575,
+550,112,142.3,178,211,286,380,480,500,
+750,95,114.7,147,167,195,216,231,236,
+800,88,112,120,129,150,169,183,,
+900,69,70,71,73,76,81,,,
+1100,22.4,,,,,,,,
+1400,2.7,,,,,,,,

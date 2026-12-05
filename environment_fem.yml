@@ -24,6 +24,7 @@ dependencies:
   # Numerical computation and postprocessing
   - numpy=2.4.2
   - pandas=3.0.1
+  - scipy=1.18.1
 
   # Thermal history storage
   - hdf5=1.14.6=mpi_mpich_*

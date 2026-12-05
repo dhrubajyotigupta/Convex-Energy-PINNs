@@ -1,0 +1,7 @@
+field,weighted_RMS_difference,weighted_reference_RMS,relative_RMS_percent,maximum_pointwise_difference,comparison
+stress,1398492.5927669473,86826867.04897973,1.6106680343286446,9381236.846030924,full-left vs reflected full-right (3D cell averages)
+plastic_strain,0.0001615516347448347,0.004578774294251994,3.528272510563362,0.0012624269031399757,full-left vs reflected full-right (3D cell averages)
+kappa,5.538099166326061e-05,0.00930254491370777,0.5953316235179248,0.0005512441154775713,full-left vs reflected full-right (3D cell averages)
+clamped_stress,2164872.5471215937,229280145.49164474,0.9442041056278396,20444800.141770802,full-left vs reflected full-right (3D cell averages)
+clamped_plastic_strain,0.0001615520519635518,0.0045786084964043825,3.528409386616477,0.0012624269031399757,full-left vs reflected full-right (3D cell averages)
+clamped_kappa,5.537823746945275e-05,0.009302480881784146,0.5953061142849844,0.0005512441154775713,full-left vs reflected full-right (3D cell averages)

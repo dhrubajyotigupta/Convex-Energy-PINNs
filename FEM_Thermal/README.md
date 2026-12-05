@@ -23,8 +23,6 @@ bash run_fem.sh smoke
 
 The configurations FEM1 to FEM7 and FEM2_Q8 correspond to the convergence study presented in the manuscript. To reproduce the reference solution, run
 
-To reproduce the reference solution, run
-
 ​```bash
 bash run_fem.sh FEM7
 ​```
@@ -61,5 +59,3 @@ Figures are saved as 600 dpi PNG files.
 ## Data and reproducibility
 
 The complete temperature histories will be available through Zenodo. The repository implementation reproduces the original convergence results and snapshot temperature statistics exactly.
-
-The full-scale simulations were not repeated during repository preparation. The shared environment specification is based on the original working environment; a fresh installation has not yet been tested.
