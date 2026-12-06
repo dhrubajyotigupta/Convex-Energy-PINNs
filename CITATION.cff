@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software in your research, please cite our accompanying manuscript and numerical dataset."
 title: "Convex Energy PINNs"
 type: software
+license: MIT
 authors:
   - given-names: Dhrubajyoti
     family-names: Gupta
