@@ -64,6 +64,6 @@ The downloader can also retrieve individual archives when needed. For example, t
 python download_data.py FEM_Thermal.zip
 ```
 
-Downloads are checked against the SHA-256 manifest and extracted under `_local_runs/zenodo/`. The full numerical archives retain the original research directory names and are separate from the output directories used by the repository scripts. See the accompanying Zenodo README for their contents.
+Downloaded files are verified and extracted under _local_runs/zenodo/. The numerical archives retain the original research directory structure. See the accompanying Zenodo README for details.
 
 All locally generated results are stored under the repository-root `_local_runs/` directory, separately from the supplied models and numerical results.
