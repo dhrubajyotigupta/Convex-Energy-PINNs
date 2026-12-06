@@ -10,13 +10,9 @@ The mechanical models predict deformation and stress in a laser-heated SS316L su
 
 The shared modules `mechanical_material.py`, `j2_torch.py` and `thermal_loader.py` handle material properties, constitutive updates and temperature evaluation. They reuse the material tables in `FEM_Mechanics/material/` and the saved Thermal Energy PINN. Both mechanical PINNs use the same time grid in `Mechanics_Energy/best_run/time_grid_s.npy` and advance through 380 heating and cooling increments, one ambient closure increment and 20 release increments.
 
-## Requirements
-
-Python, PyTorch, NumPy, SciPy and Matplotlib are required. MCR also requires PETSc, petsc4py and threadpoolctl. A CUDA-capable GPU is recommended for training and history replay.
-
-Run the following commands from the repository root.
-
 ## Training and refinement
+
+Use the PINN environment described in the [main README](../README.md#environment-setup). Run all commands from the repository root.
 
 ```bash
 bash Mechanics_PINNs/Mechanics_Vanilla/run.sh --seed 6 --device cuda:0
@@ -41,7 +37,7 @@ python -B Mechanics_PINNs/Mechanics_Energy/mechanics_energy_verify.py --device c
 python -B Mechanics_PINNs/Proposed_MCR_Refinement/mcr_verify.py --device cuda:0
 ```
 
-These scripts reproduce the physics diagnostics in each method's `results/physics_verification.csv` using the saved solutions. They check history reconstruction, constitutive response, boundary constraints and equilibrium diagnostics, as applicable to each method. No retraining or FEM solution files are required.
+These scripts reproduce the diagnostics in each method's `results/physics_verification.csv` using the saved solutions. They check history reconstruction, constitutive response, boundary constraints and equilibrium diagnostics, as applicable to each method. No retraining or FEM solution files are required.
 
 ## Visualization
 
@@ -51,7 +47,7 @@ python -B Mechanics_PINNs/Mechanics_Energy/mechanics_energy_plot.py
 python -B Mechanics_PINNs/Proposed_MCR_Refinement/mcr_plot.py
 ```
 
-The plots include training or refinement diagnostics, displacement histories and displacement fields. All figures are saved as 600 dpi PNG files. Training, refinement, verification and plotting outputs are written to the repository-level `_local_runs/` directory.
+The plots include training or refinement diagnostics, displacement histories and displacement fields. Figures are saved as 600 dpi PNG files. Generated outputs are written to the repository-root `_local_runs/` directory.
 
 ## Saved solutions and data
 
@@ -59,4 +55,4 @@ Each method includes its selected solution in `best_run/` and a standalone verif
 
 The saved PINN checkpoints support prediction and chronological history replay, but are not complete training restart archives. Stress and plastic history at arbitrary points require replay of the preceding increments.
 
-The accompanying Zenodo archive will provide the full seven-seed results, restart checkpoints, hyperparameter searches and detailed numerical fields for the manuscript results notebook. The standalone verification and plotting scripts do not require these additional data.
+Standalone verification and visualization require no additional numerical data. See the [main README](../README.md) for manuscript reproduction and the full seven-seed numerical results on Zenodo.
