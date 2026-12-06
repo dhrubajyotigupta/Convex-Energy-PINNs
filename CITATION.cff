@@ -3,6 +3,7 @@ message: "If you use this software in your research, please cite our accompanyin
 title: "Convex Energy PINNs"
 type: software
 license: MIT
+version: "1.0.0"
 authors:
   - given-names: Dhrubajyoti
     family-names: Gupta
