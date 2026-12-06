@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite our accompanying manuscript and numerical dataset."
+title: "Convex Energy PINNs"
+type: software
+authors:
+  - given-names: Dhrubajyoti
+    family-names: Gupta
+  - given-names: Rohit
+    family-names: Kannan
+  - given-names: Zhenyu James
+    family-names: Kong
+repository-code: "https://github.com/dhrubajyotigupta/Convex-Energy-PINNs"
+keywords:
+  - Physics-informed neural networks
+  - Scientific machine learning
+  - Convex energy minimization
+  - Deep energy method
+  - Metal additive manufacturing
+  - Thermo-elastoplasticity
